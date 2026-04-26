@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Harshita Chaudhury | Portfolio</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { font-family: 'Segoe UI', sans-serif; background: #0f172a; color: #f8fafc; line-height: 1.6; }
+
+        /* Hero Section */
+        header {
+            height: 60vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            background: linear-gradient(135deg, #0f172a 0%, #1e293b 100%);
+            text-align: center;
+            padding: 20px;
+            border-bottom: 4px solid #38bdf8;
+        }
+
+        header h1 { font-size: 3.5rem; color: #38bdf8; margin-bottom: 10px; }
+        header p { font-size: 1.2rem; color: #94a3b8; max-width: 700px; }
+
+        .container { max-width: 1100px; margin: 50px auto; padding: 0 20px; }
+
+        /* Skills Section - Flexbox */
+        .skills-container {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 15px;
+            margin-bottom: 60px;
+        }
+
+        .skill-pill {
+            background: #1e293b;
+            border: 1px solid #334155;
+            padding: 10px 25px;
+            border-radius: 50px;
+            font-weight: 600;
+            color: #38bdf8;
+            transition: 0.3s;
+        }
+
+        .skill-pill:hover { background: #38bdf8; color: #0f172a; transform: scale(1.05); }
+
+        .section-title { text-align: center; margin-bottom: 40px; font-size: 2rem; color: #f1f5f9; }
+
+        /* Projects Section - Flexbox */
+        .project-grid {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 30px;
+        }
+
+        .card {
+            background: #1e293b;
+            border: 1px solid #334155;
+            border-radius: 12px;
+            padding: 30px;
+            flex: 1 1 calc(50% - 30px);
+            min-width: 300px;
+            display: flex;
+            flex-direction: column;
+            transition: 0.3s;
+        }
+
+        .card:hover { border-color: #38bdf8; box-shadow: 0 10px 30px -10px rgba(56, 189, 248, 0.3); }
+        .card h3 { font-size: 1.6rem; margin-bottom: 15px; color: #38bdf8; }
+        .card p { color: #94a3b8; margin-bottom: 25px; flex-grow: 1; }
+
+        .btn {
+            background: transparent;
+            color: #38bdf8;
+            border: 2px solid #38bdf8;
+            padding: 10px 20px;
+            border-radius: 6px;
+            text-decoration: none;
+            font-weight: bold;
+            text-align: center;
+            transition: 0.3s;
+        }
+
+        .btn:hover { background: #38bdf8; color: #0f172a; }
+
+        @media (max-width: 768px) {
+            header h1 { font-size: 2.5rem; }
+            .card { flex: 1 1 100%; }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Harshita Chaudhury</h1>
+        <p>Computer Science Student | Cybersecurity Enthusiast | Full-Stack Learner</p>
+    </header>
+
+    <div class="container">
+        <h2 class="section-title">Technical Skills</h2>
+        <div class="skills-container">
+            <div class="skill-pill">C Programming</div>
+            <div class="skill-pill">JavaScript</div>
+            <div class="skill-pill">HTML5</div>
+            <div class="skill-pill">CSS3 (Flex/Grid)</div>
+            <div class="skill-pill">Cyber Security</div>
+            <div class="skill-pill">Data Analysis</div>
+        </div>
+
+        <h2 class="section-title">Key Projects</h2>
+        <div class="project-grid">
+            <div class="card">
+                <h3>Aegis Consent Bridge</h3>
+                <p>An award-winning privacy solution developed for the <strong>ISEA & DSCI Cyber Security Innovation Challenge</strong>. Focused on secure data consent and user privacy architecture.</p>
+                <a href="#" class="btn">Project Details</a>
+            </div>
+
+            <div class="card">
+                <h3>Simple Calculator</h3>
+                <p>A logic-based web application built to master DOM manipulation in JavaScript and advanced layout techniques in CSS.</p>
+                <a href="https://github.com/harshitachaudhury12-del/simple-calculator" class="btn">View on GitHub</a>
+            </div>
+        </div>
+    </div>
+
+</body>
+</html>
